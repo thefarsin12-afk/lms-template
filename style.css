@@ -1,0 +1,31 @@
+.submit-btn{
+
+    transition: transform 0.5s ease-in-out !important;
+}
+
+.submit-btn:hover{
+
+    transform: translateY(-3px);
+}
+
+.card{
+
+    transition: transform 0.3s linear;
+}
+
+.card:hover{
+
+    transform: scale(1.05);
+    box-shadow: 1px 10px 12px rgb(146, 145, 145);
+}
+
+.why:hover{
+
+    transform: scale(1.05);
+    box-shadow: 1px 1px 10px rgb(206, 206, 206) !important;
+}
+
+.why{
+
+    transition: transform 0.3s ease-in-out ;
+}
