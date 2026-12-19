@@ -1,3 +1,8 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
 .submit-btn{
 
     transition: transform 0.5s ease-in-out !important;
@@ -77,3 +82,7 @@
 
     transition: transform 0.3s ease-in-out ;
 }
+
+/* login section start */
+
+/* login section end */
